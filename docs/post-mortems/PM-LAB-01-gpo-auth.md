@@ -30,6 +30,6 @@
   3. Always revert temporary DC logon exceptions immediately and verify enforcement via **Event ID 4625**.
 
 ## Evidence
-- Broken report: `assets/BF-LAB-01-broken-report.png`
-- Rollback Event 4625: `assets/CHG-LAB-01-rollback-4625.png`
-- Fixed report: `assets/BF-LAB-01-fixed-report.png`
+- Broken report: [BF-LAB-01-broken-report.png](../../assets/BF-LAB-01-broken-report.png)
+- Rollback Event 4625: [CHG-LAB-01-rollback-4625.png](../../assets/CHG-LAB-01-rollback-4625.png)
+- Fixed report: [BF-LAB-01-fixed-report.png](../../assets/BF-LAB-01-fixed-report.png)
